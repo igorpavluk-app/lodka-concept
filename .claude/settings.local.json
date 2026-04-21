@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"/Users/igo/Desktop/Site Lodka/frames/hero\")",
+      "Bash(ffmpeg -y -i scr/3.mp4 -vf \"fps=24,scale=1600:-2\" -q:v 4 frames/hero/%04d.jpg)",
+      "Bash(mkdir -p \"/Users/igo/Desktop/Site Lodka/frames/motion\")",
+      "Bash(ffmpeg -y -i scr/1.mp4 -vf \"fps=24,scale=1600:-2\" -q:v 4 frames/motion/%04d.jpg)",
+      "Bash(curl -s -o /dev/null -w \"HTML %{http_code}\\\\n\" http://localhost:8765/index.html)",
+      "Bash(curl -s -o /dev/null -w \"CSS  %{http_code}\\\\n\" http://localhost:8765/style.css)",
+      "Bash(curl -s -o /dev/null -w \"JS   %{http_code}\\\\n\" http://localhost:8765/script.js)",
+      "Bash(curl -s -o /dev/null -w \"F0001 %{http_code}\\\\n\" http://localhost:8765/frames/hero/0001.jpg)",
+      "Bash(curl -s -o /dev/null -w \"F0169 %{http_code}\\\\n\" http://localhost:8765/frames/hero/0169.jpg)",
+      "Bash(curl *)",
+      "WebFetch(domain:wajer.com)",
+      "Read(//tmp/**)",
+      "Bash(:)",
+      "Bash(mkdir -p /tmp/wajerjs)",
+      "Bash(gh auth *)",
+      "Bash(git --version)",
+      "Bash(rm -f .DS_Store)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit -m 'Initial commit: LODKA concept deck *)"
+    ]
+  }
+}

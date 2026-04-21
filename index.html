@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>LODKA / Model 82 — Concept deck</title>
+    <meta name="description" content="Client presentation — LODKA Model 82" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ============= PRESENTATION CHROME ============= -->
+
+    <!-- Top deck banner — signals "this is a client pitch" -->
+    <div class="deck-banner" aria-label="Presentation header">
+      <div class="deck-banner-inner">
+        <span class="deck-mark">● Concept deck</span>
+        <span class="deck-title">LODKA / Model 82</span>
+        <span class="deck-meta">Client presentation · v1 · 2026.04</span>
+      </div>
+    </div>
+
+    <!-- Right-hand chapter indicator (fixed) -->
+    <aside class="deck-index" aria-hidden="true">
+      <span class="deck-index-current">00</span>
+      <span class="deck-index-sep">/</span>
+      <span class="deck-index-total">10</span>
+    </aside>
+
+    <!-- Bottom scroll progress bar (fixed) -->
+    <div class="deck-progress" aria-hidden="true">
+      <div class="deck-progress-bar"></div>
+    </div>
+
+    <!-- ============= NAV ============= -->
+    <header class="nav">
+      <div class="nav-inner">
+        <a href="#top" class="logo">LODKA<span class="reg">®</span></a>
+        <nav class="nav-links">
+          <a href="#design">Design</a>
+          <a href="#motion">Motion</a>
+          <a href="#interior">Interior</a>
+          <a href="#specs">Specs</a>
+        </nav>
+        <a href="#cta" class="nav-cta">Next steps</a>
+      </div>
+    </header>
+
+    <!-- ============= 00 · HERO — scroll-driven image sequence ============= -->
+    <section class="hero" id="top" data-chapter="00" data-chapter-label="Cover" data-scroll-driven>
+      <div class="hero-canvas-wrap">
+        <canvas id="heroCanvas"></canvas>
+        <div class="hero-vignette"></div>
+      </div>
+
+      <div class="hero-overlay">
+        <div class="hero-meta-row">
+          <span class="mask-up"><span>LODKA<span class="reg">®</span> / Model 82</span></span>
+          <span class="mask-up"><span>Est. 2026</span></span>
+        </div>
+
+        <h1 class="display" data-reveal="mask">
+          <span class="line-mask"><span class="line-inner">A study</span></span>
+          <span class="line-mask"><span class="line-inner"><em>in proportion.</em></span></span>
+        </h1>
+
+        <p class="display-sub blur-in">
+          A concept frame of how your brand could arrive on the web.
+        </p>
+
+        <div class="hero-footer">
+          <span class="mask-up"><span>00 — Cover</span></span>
+          <span class="mask-up"><span>Scroll ↓</span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============= 01 · ETHOS ============= -->
+    <section class="chapter chapter-light" id="ethos" data-chapter="01" data-chapter-label="Ethos">
+      <div class="chapter-head">
+        <span class="chapter-num reveal-up">01 — Ethos</span>
+      </div>
+      <div class="chapter-body">
+        <h2 class="editorial split-words">
+          Designed for those who understand that less is harder than more.
+        </h2>
+        <div class="editorial-meta">
+          <div class="reveal-up"><span class="meta-label">Studio</span><span class="meta-value">Lodka Works</span></div>
+          <div class="reveal-up"><span class="meta-label">Length</span><span class="meta-value">8.20 m</span></div>
+          <div class="reveal-up"><span class="meta-label">Power</span><span class="meta-value">Mercury V8 300</span></div>
+          <div class="reveal-up"><span class="meta-label">Finish</span><span class="meta-value">Graphite / Teak</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============= 02 · DESIGN ============= -->
+    <section class="chapter chapter-dark" id="design" data-chapter="02" data-chapter-label="Design">
+      <div class="chapter-head chapter-head-dark">
+        <span class="chapter-num reveal-up">02 — Design</span>
+        <h2 class="chapter-title" data-reveal="mask">
+          <span class="line-mask"><span class="line-inner">Lines that</span></span>
+          <span class="line-mask"><span class="line-inner"><em>won't quit.</em></span></span>
+        </h2>
+      </div>
+
+      <div class="render-editorial">
+        <!-- 01 — Profile. Image left, caption right -->
+        <article class="spread spread-left">
+          <figure class="spread-img reveal-up">
+            <img src="scr/02_01.png" alt="Profile view" loading="lazy" />
+          </figure>
+          <aside class="spread-caption">
+            <span class="spread-num"><em>01</em></span>
+            <h3 class="spread-title" data-reveal="mask">
+              <span class="line-mask"><span class="line-inner">Profile,</span></span>
+              <span class="line-mask"><span class="line-inner">starboard.</span></span>
+            </h3>
+            <p class="blur-in">
+              Graphite matte finish. T-top shade. The full sheer line
+              read from abeam — low, intentional, uninterrupted.
+            </p>
+            <span class="spread-meta reveal-up">Render 01 · of 03</span>
+          </aside>
+        </article>
+
+        <!-- 02 — Three-quarter. Caption left, image right, offset -->
+        <article class="spread spread-right">
+          <aside class="spread-caption">
+            <span class="spread-num"><em>02</em></span>
+            <h3 class="spread-title" data-reveal="mask">
+              <span class="line-mask"><span class="line-inner">Three-quarter,</span></span>
+              <span class="line-mask"><span class="line-inner">aft.</span></span>
+            </h3>
+            <p class="blur-in">
+              The Mercury Verado V8 sits clean against the transom;
+              the teak lounge unfolds toward the water.
+            </p>
+            <span class="spread-meta reveal-up">Render 02 · of 03</span>
+          </aside>
+          <figure class="spread-img reveal-up">
+            <img src="scr/02_02.png" alt="Three quarter" loading="lazy" />
+          </figure>
+        </article>
+
+        <!-- 03 — Deck plan. Full width, inline caption bar -->
+        <article class="spread spread-full">
+          <div class="spread-caption-inline">
+            <span class="spread-num small"><em>03</em></span>
+            <div class="spread-inline-text">
+              <h3 data-reveal="mask">
+                <span class="line-mask"><span class="line-inner">Deck plan.</span></span>
+              </h3>
+              <span class="spread-meta">4.8 m² open cockpit · 8 guests</span>
+            </div>
+            <span class="spread-index reveal-up">Render 03 · of 03</span>
+          </div>
+          <figure class="spread-img spread-img-wide reveal-up">
+            <img src="scr/02_03.png" alt="Deck plan" loading="lazy" />
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============= 03 · MOTION — second canvas sequence ============= -->
+    <section class="scroll-video" id="motion" data-chapter="03" data-chapter-label="Motion" data-scroll-driven>
+      <div class="scroll-video-canvas-wrap">
+        <canvas id="motionCanvas"></canvas>
+        <div class="scroll-video-overlay"></div>
+      </div>
+
+      <div class="scroll-video-text-stack">
+        <div class="scroll-video-text" data-step="0">
+          <span class="chapter-num">03 — Motion</span>
+          <h2 class="chapter-title light" data-reveal="mask">
+            <span class="line-mask"><span class="line-inner">Silence,</span></span>
+            <span class="line-mask"><span class="line-inner"><em>then power.</em></span></span>
+          </h2>
+        </div>
+        <div class="scroll-video-text" data-step="1">
+          <span class="chapter-num">03 — Motion</span>
+          <h2 class="chapter-title light" data-reveal="mask">
+            <span class="line-mask"><span class="line-inner">Zero to</span></span>
+            <span class="line-mask"><span class="line-inner">forty knots,</span></span>
+            <span class="line-mask"><span class="line-inner"><em>held level.</em></span></span>
+          </h2>
+        </div>
+        <div class="scroll-video-text" data-step="2">
+          <span class="chapter-num">03 — Motion</span>
+          <h2 class="chapter-title light" data-reveal="mask">
+            <span class="line-mask"><span class="line-inner">A hull that</span></span>
+            <span class="line-mask"><span class="line-inner"><em>holds its line.</em></span></span>
+          </h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============= 04 · AT PACE ============= -->
+    <section class="chapter chapter-light" id="aerial" data-chapter="04" data-chapter-label="At pace">
+      <div class="chapter-head">
+        <span class="chapter-num reveal-up">04 — At pace</span>
+        <h2 class="chapter-title dark" data-reveal="mask">
+          <span class="line-mask"><span class="line-inner">A shape that</span></span>
+          <span class="line-mask"><span class="line-inner"><em>answers the sea.</em></span></span>
+        </h2>
+      </div>
+      <figure class="image-full reveal-up">
+        <img src="scr/06.png" alt="Aerial at pace" loading="lazy" />
+        <figcaption>
+          <span>Overhead · 34 kn</span>
+          <span>Adriatic, early morning</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- ============= 05 · COMMAND (split) ============= -->
+    <section class="chapter chapter-split" id="interior" data-chapter="05" data-chapter-label="Command">
+      <div class="split-image reveal-up">
+        <img src="scr/12.png" alt="Command position" loading="lazy" />
+      </div>
+      <div class="split-text">
+        <span class="chapter-num reveal-up">05 — Command</span>
+        <h2 class="chapter-title dark" data-reveal="mask">
+          <span class="line-mask"><span class="line-inner">Hands on the</span></span>
+          <span class="line-mask"><span class="line-inner"><em>horizon.</em></span></span>
+        </h2>
+        <p class="blur-in">
+          Leather bolster. Matte helm. A single, quiet switch
+          for everything that matters. The instruments sit
+          where the eye already is.
+        </p>
+        <dl class="mini-spec">
+          <div class="reveal-up"><dt>Helm</dt><dd>Matte anodised</dd></div>
+          <div class="reveal-up"><dt>Seat</dt><dd>Saddle-stitched leather</dd></div>
+          <div class="reveal-up"><dt>Display</dt><dd>12.4" anti-glare</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============= 06 · COCKPIT (reverse split) ============= -->
+    <section class="chapter chapter-split chapter-split-reverse" data-chapter="06" data-chapter-label="Cockpit">
+      <div class="split-text">
+        <span class="chapter-num reveal-up">06 — Cockpit</span>
+        <h2 class="chapter-title dark" data-reveal="mask">
+          <span class="line-mask"><span class="line-inner">Open. Uncluttered.</span></span>
+          <span class="line-mask"><span class="line-inner"><em>Entirely yours.</em></span></span>
+        </h2>
+        <p class="blur-in">
+          The cockpit is a room without walls — teak underfoot,
+          a single bench that becomes a sunbed, a shade that
+          never interrupts the view.
+        </p>
+      </div>
+      <div class="split-image reveal-up">
+        <img src="scr/11.png" alt="Cockpit at speed" loading="lazy" />
+      </div>
+    </section>
+
+    <!-- ============= 07 · PLACE (cinema) ============= -->
+    <section class="chapter chapter-black chapter-place" data-chapter="07" data-chapter-label="Place">
+      <figure class="image-cinema">
+        <video
+          data-autoplay
+          src="scr/4.mp4"
+          muted
+          playsinline
+          loop
+          preload="metadata"
+        ></video>
+        <figcaption>
+          <span class="chapter-num reveal-up">07 — Place</span>
+          <h2 class="chapter-title light" data-reveal="mask">
+            <span class="line-mask"><span class="line-inner">From the</span></span>
+            <span class="line-mask"><span class="line-inner">Italian lakes</span></span>
+            <span class="line-mask"><span class="line-inner"><em>to the open coast.</em></span></span>
+          </h2>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- ============= 08 · AMBIENCE (video loop, not scroll) ============= -->
+    <section class="chapter chapter-black chapter-ambient" data-chapter="08" data-chapter-label="Ambience">
+      <div class="media-full">
+        <video
+          class="media-video"
+          data-autoplay
+          src="scr/2.mp4"
+          muted
+          playsinline
+          loop
+          preload="metadata"
+        ></video>
+        <div class="media-overlay soft"></div>
+        <div class="media-caption centered">
+          <span class="chapter-num reveal-up">08 — Ambience</span>
+          <h2 class="chapter-title light xl" data-reveal="mask">
+            <span class="line-mask"><span class="line-inner">Built for the</span></span>
+            <span class="line-mask"><span class="line-inner"><em>hour before sunset.</em></span></span>
+          </h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============= 09 · SPECS ============= -->
+    <section class="chapter chapter-light" id="specs" data-chapter="09" data-chapter-label="Specs">
+      <div class="chapter-head">
+        <span class="chapter-num reveal-up">09 — Specifications</span>
+        <h2 class="chapter-title dark" data-reveal="mask">
+          <span class="line-mask"><span class="line-inner">Numbers,</span></span>
+          <span class="line-mask"><span class="line-inner"><em>for the record.</em></span></span>
+        </h2>
+      </div>
+
+      <table class="spec-table">
+        <tbody>
+          <tr class="reveal-up"><th>Length overall</th><td>8.20 m</td><td class="sub">26' 11"</td></tr>
+          <tr class="reveal-up"><th>Beam</th><td>2.50 m</td><td class="sub">8' 2"</td></tr>
+          <tr class="reveal-up"><th>Dry weight</th><td>1 680 kg</td><td class="sub">3 704 lb</td></tr>
+          <tr class="reveal-up"><th>Engine</th><td>Mercury Verado V8</td><td class="sub">300 hp</td></tr>
+          <tr class="reveal-up"><th>Top speed</th><td>48 kn</td><td class="sub">55 mph</td></tr>
+          <tr class="reveal-up"><th>Fuel</th><td>280 L</td><td class="sub">74 gal</td></tr>
+          <tr class="reveal-up"><th>Capacity</th><td>8 guests</td><td class="sub">CE Cat. C</td></tr>
+          <tr class="reveal-up"><th>Build</th><td>Hand-laid GRP</td><td class="sub">Teak deck</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ============= 10 · NEXT STEPS — pitch close ============= -->
+    <section class="chapter chapter-cta" id="cta" data-chapter="10" data-chapter-label="Next steps">
+      <div class="cta-inner">
+        <span class="chapter-num reveal-up">10 — Next steps</span>
+        <h2 class="editorial center" data-reveal="mask">
+          <span class="line-mask"><span class="line-inner">Let's continue</span></span>
+          <span class="line-mask"><span class="line-inner"><em>the conversation.</em></span></span>
+        </h2>
+        <p class="cta-sub blur-in">
+          This is a concept frame — not final copy, not final renders.
+          It exists to show how your brand could feel at rest on the web.
+          The tone, pacing, and rhythm can all move with you.
+        </p>
+
+        <div class="pitch-grid">
+          <div class="pitch-cell reveal-up">
+            <span class="pitch-label">Phase 01 — Discovery</span>
+            <p>Audit, reference review, tone alignment.</p>
+            <span class="pitch-dur">1 week</span>
+          </div>
+          <div class="pitch-cell reveal-up">
+            <span class="pitch-label">Phase 02 — Design</span>
+            <p>Art direction, module system, motion study.</p>
+            <span class="pitch-dur">3 weeks</span>
+          </div>
+          <div class="pitch-cell reveal-up">
+            <span class="pitch-label">Phase 03 — Build</span>
+            <p>Front-end build, scroll craft, CMS, QA.</p>
+            <span class="pitch-dur">4 weeks</span>
+          </div>
+        </div>
+
+        <div class="cta-buttons">
+          <a href="mailto:studio@lodka.works" class="btn">Book a review call</a>
+          <a href="#" class="btn-text">Download this deck as PDF →</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <span>LODKA<span class="reg">®</span> · Concept deck v1</span>
+        <span>Presented by Lodka Works · 2026</span>
+        <span>studio@lodka.works</span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
